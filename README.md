@@ -126,17 +126,6 @@ research_areas:
 Future ─── Quantum Machine Learning Research
 ```
 
----
-
-
-# 📊 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=medbouchekouf&theme=tokyo-night"/>
-
-</div>
-
 
 
 
